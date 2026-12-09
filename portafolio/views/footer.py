@@ -6,7 +6,10 @@ from portafolio.styles.styles import Size
 
 def footer(data: Media) -> rx.Component:
     return rx.vstack(
-        rx.text("Nombre"),
+        rx.text(
+            "Franco Jesús Chinguel Mendoza",
+            weight="bold",
+        ),
         media(data),
         spacing=Size.SMALL.value
     )

@@ -15,9 +15,21 @@ def index() -> rx.Component:
     return rx.center(
         # rx.theme_panel(),
         rx.vstack(
-            header(DATA),
-            about(DATA.about),
-            rx.divider(),
+            rx.box(
+                header(DATA),
+                width="100%",
+                padding=EmSize.MEDIUM.value,
+                border="1px solid rgba(255,255,255,0.08)",
+                border_radius="28px",
+                background="linear-gradient(135deg, rgba(74,136,104,0.18), rgba(255,255,255,0.025))",
+                box_shadow="0 24px 80px rgba(0,0,0,0.24)",
+            ),
+            rx.box(
+                about(DATA.about),
+                width="100%",
+                padding_y=EmSize.MEDIUM.value,
+            ),
+            rx.divider(color_scheme="gray"),
             tech_stack(DATA.technologies),
             info("Experiencia", DATA.experience),
             info("Proyectos", DATA.projects),

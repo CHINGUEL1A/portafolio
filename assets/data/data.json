@@ -1,128 +1,128 @@
 {
-    "title": "Thomas A. Anderson (Neo) | Portafolio",
-    "description": "Soy Neo, posiblemente el mejor programador de la historia.",
+    "title": "Franco Jesús Chinguel Mendoza | Portafolio",
+    "description": "Portafolio profesional de Franco Jesús Chinguel Mendoza.",
     "image": "/avatar.jpg",
     "avatar": "/avatar.jpg",
-    "name": "Thomas A. Anderson (Neo)",
-    "skill": "Programador, hacker y el Elegido",
-    "location": "Matrix y el mundo real",
+    "name": "Franco Jesús Chinguel Mendoza",
+    "skill": "Desarrollador de software",
+    "location": "Perú",
     "media": {
-        "email": "neo@metacortex.com",
-        "cv": "/data/cv.pdf",
-        "github": "https://github.com/thomasanderson",
-        "likedin": "https://linkedin.com/in/thomasanderson"
+        "email": "",
+        "cv": "",
+        "github": "https://github.com/CHINGUEL1A",
+        "likedin": ""
     },
-    "about": "Soy un programador inquieto con una doble vida, ya que trabajo en una prestigiosa empresa de software pero también he cometido todos los crímenes informáticos que existen. Tengo la sensación de que nada es lo que parece ser.",
+    "about": "Soy Franco Jesús, desarrollador de software enfocado en crear soluciones digitales claras, útiles y bien diseñadas. Me interesa seguir aprendiendo, construir proyectos reales y transformar ideas en experiencias web modernas.",
     "technologies": [
-        {
-            "icon": "devicon-devicon-plain",
-            "name": "Binario"
-        },
-        {
-            "icon": "devicon-devicon-plain",
-            "name": "Ensamblador"
-        },
-        {
-            "icon": "devicon-devicon-plain",
-            "name": "COBOL"
-        },
-        {
-            "icon": "devicon-c-plain",
-            "name": "C"
-        },
         {
             "icon": "devicon-python-plain",
             "name": "Python"
+        },
+        {
+            "icon": "devicon-html5-plain",
+            "name": "HTML"
+        },
+        {
+            "icon": "devicon-css3-plain",
+            "name": "CSS"
+        },
+        {
+            "icon": "devicon-javascript-plain",
+            "name": "JavaScript"
+        },
+        {
+            "icon": "devicon-git-plain",
+            "name": "Git"
         }
     ],
     "experience": [
         {
-            "icon": "terminal",
-            "title": "Metacortex",
-            "subtitle": "Programador",
-            "description": "Programo software respetable desde un cubículo.",
-            "date": "1999"
+            "icon": "code-2",
+            "title": "Desarrollo de software",
+            "subtitle": "Proyectos personales",
+            "description": "Creación de aplicaciones y sitios web con atención a la estructura, la experiencia de usuario y la calidad del código.",
+            "date": "Actualidad"
         },
         {
-            "icon": "rabbit",
-            "title": "Nebuchadnezzar",
-            "subtitle": "El Elegido",
-            "description": "Me encargo de salvar el mundo.",
-            "date": "1999 - Actualidad"
+            "icon": "sparkles",
+            "title": "Aprendizaje continuo",
+            "subtitle": "Tecnología y desarrollo",
+            "description": "Exploración constante de nuevas herramientas, buenas prácticas y soluciones modernas.",
+            "date": "Siempre"
         }
     ],
     "projects": [
         {
-            "icon": "bar-chart-4",
-            "title": "Software random",
-            "subtitle": "Software propiedad de Metacortex",
-            "description": "Herramienta para hacer rico a otras personas.",
+            "icon": "layout-dashboard",
+            "title": "Portafolio profesional",
+            "subtitle": "Sitio web personal",
+            "description": "Portafolio responsive desarrollado para presentar perfil, habilidades y proyectos de forma clara.",
             "technologies": [
                 {
                     "icon": "devicon-python-plain",
                     "name": "Python"
                 },
                 {
-                    "icon": "devicon-django-plain",
-                    "name": "Django"
+                    "icon": "devicon-css3-plain",
+                    "name": "CSS"
                 }
             ],
             "image": "/project_1.jpg",
-            "url": "https://matrix.fandom.com/wiki/MetaCortex",
-            "github": "https://github.com/thomasanderson"
+            "url": "https://github.com/CHINGUEL1A/portafolio",
+            "github": "https://github.com/CHINGUEL1A/portafolio"
         },
         {
-            "icon": "bug-off",
-            "title": "Hackeo Matrix",
-            "subtitle": "Mi obra maestra",
-            "description": "Migración del Matrix al mundo real y hackeo del sistema ficticio para salvar a la humanidad.",
+            "icon": "github",
+            "title": "Repositorios de desarrollo",
+            "subtitle": "Código abierto",
+            "description": "Colección de proyectos y prácticas de programación disponibles en mi perfil de GitHub.",
             "technologies": [
                 {
-                    "icon": "devicon-devicon-plain",
-                    "name": "Binario"
+                    "icon": "devicon-git-plain",
+                    "name": "Git"
                 }
             ],
             "image": "/project_2.jpg",
-            "url": "https://matrix.fandom.com/wiki/Wiki",
-            "github": "https://github.com/thomasanderson"
+            "url": "https://github.com/CHINGUEL1A",
+            "github": "https://github.com/CHINGUEL1A"
         }
     ],
     "training": [
         {
-            "icon": "backpack",
-            "title": "Central West Junior High",
-            "subtitle": "Una escuela",
-            "description": "Aprendí cosas.",
-            "date": "Indeterminado",
-            "certificate": "https://en.wikipedia.org/wiki/Neo_(The_Matrix)"
+            "icon": "book-open",
+            "title": "Formación técnica",
+            "subtitle": "Programación y desarrollo web",
+            "description": "Aprendizaje práctico mediante proyectos, documentación y cursos especializados.",
+            "date": "Actualidad",
+            "certificate": "https://github.com/CHINGUEL1A"
         },
         {
             "icon": "graduation-cap",
-            "title": "Owen Patterson High",
-            "subtitle": "Otra escuela",
-            "description": "Aprendí más cosas.",
-            "date": "Indeterminado",
-            "certificate": "https://en.wikipedia.org/wiki/Neo_(The_Matrix)"
+            "title": "Desarrollo profesional",
+            "subtitle": "Buenas prácticas",
+            "description": "Interés en arquitectura, mantenibilidad, rendimiento y diseño de interfaces accesibles.",
+            "date": "Actualidad",
+            "certificate": ""
         }
     ],
     "extras": [
         {
             "image": "/extra_1.jpg",
-            "title": "The Matrix",
-            "description": "Aparecí en esta película.",
-            "url": "https://en.wikipedia.org/wiki/The_Matrix"
+            "title": "GitHub",
+            "description": "Proyectos y código disponible públicamente.",
+            "url": "https://github.com/CHINGUEL1A"
         },
         {
             "image": "/extra_2.jpg",
-            "title": "The Matrix Reloaded",
-            "description": "Y en esta otra.",
-            "url": "https://en.wikipedia.org/wiki/The_Matrix_Reloaded"
+            "title": "Aprendizaje",
+            "description": "Recursos y tecnologías que continúan impulsando mis habilidades.",
+            "url": ""
         },
         {
             "image": "/extra_3.jpg",
-            "title": "The Matrix Revolutions",
-            "description": "Y en esta más.",
-            "url": "https://en.wikipedia.org/wiki/The_Matrix_Revolutions"
+            "title": "Contacto",
+            "description": "Disponible para conversar sobre proyectos y oportunidades.",
+            "url": ""
         }
     ]
 }
