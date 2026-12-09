@@ -1,6 +1,5 @@
-*.db
-*.py[cod]
-.venv
-.web
+.venv/
 __pycache__/
-public/
+.web/
+.vscode/
+*.db
