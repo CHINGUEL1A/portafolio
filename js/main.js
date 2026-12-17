@@ -10,6 +10,9 @@ const FOTOS = [
   { clave: "prisma", img: "assets/proyectos/universidad.jpg" },
   { clave: "universidad", img: "assets/proyectos/universidad.jpg" },
   { clave: "pedido", img: "assets/proyectos/gestion.jpg" },
+  { clave: "matriculawebcsharp", img: "assets/proyectos/matricula-web-csharp.png" },
+  { clave: "sistema-farmavida-jframe-sql", img: "assets/proyectos/farmavida.png" },
+  { clave: "venta-de-internet-lenguaje-java-conectado-a-sql-server-pagina-web", img: "assets/proyectos/venta-internet-java.png" },
 ];
 
 // Repos que NO quieres mostrar (por ejemplo el del portafolio)
