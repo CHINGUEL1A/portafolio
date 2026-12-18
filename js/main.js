@@ -19,7 +19,11 @@ const FOTOS = [
   { clave: "analizador-texto", img: "assets/proyectos/analizador-texto-cpp.jpg" },
   { clave: "tareas-typescript", img: "assets/proyectos/tareas-typescript.jpg" },
   { clave: "respaldo-archivos", img: "assets/proyectos/respaldo-bash.jpg" },
+  { clave: "carro-robotico", img: "assets/proyectos/carro-voz.jpg" },
 ];
+
+// Repos a los que NO se les muestra la etiqueta de lenguaje (ej. la "C")
+const SIN_LENGUAJE = ["carro-robotico"];
 
 // Repos que NO quieres mostrar (por ejemplo el del portafolio)
 const OCULTAR = ["portafolio"];
@@ -77,7 +81,7 @@ function tarjeta(repo) {
   p.textContent = repo.description || "Proyecto publicado en mi GitHub.";
   body.append(h3, p);
 
-  if (repo.language) {
+  if (repo.language && !SIN_LENGUAJE.some(x => repo.name.toLowerCase().includes(x))) {
     const l = document.createElement("div");
     l.className = "lang";
     l.textContent = repo.language;
