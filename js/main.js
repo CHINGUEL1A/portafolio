@@ -15,6 +15,10 @@ const FOTOS = [
   { clave: "venta-de-internet-lenguaje-java-conectado-a-sql-server-pagina-web", img: "assets/proyectos/venta-internet-java.png" },
   { clave: "analisis-dinamica", img: "assets/proyectos/codex-clipboard-43b08cd0-3e39-4c2f-81a8-b9e1d6ed7cb1.png" },
   { clave: "analisis-recursividad", img: "assets/proyectos/codex-clipboard-cdd330a9-eddf-4220-b08f-c9a7fea4ce1c.png" },
+    { clave: "inventario", img: "assets/proyectos/inventario-c.jpg" },
+  { clave: "analizador-texto", img: "assets/proyectos/analizador-texto-cpp.jpg" },
+  { clave: "tareas-typescript", img: "assets/proyectos/tareas-typescript.jpg" },
+  { clave: "respaldo-archivos", img: "assets/proyectos/respaldo-bash.jpg" },
 ];
 
 // Repos que NO quieres mostrar (por ejemplo el del portafolio)
